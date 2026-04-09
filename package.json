@@ -1,0 +1,17 @@
+{
+  "name": "@agiterra/knowledge-codex",
+  "version": "0.1.0",
+  "description": "Knowledge vault runtime for Codex CLI — journal, search, enrichment, compaction recovery.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "postinstall": "bash ensure-bun.sh"
+  },
+  "dependencies": {
+    "@agiterra/knowledge-tools": "agiterra/knowledge-tools#v0.2.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "author": "Tim Garthwaite <https://github.com/mividtim>"
+}

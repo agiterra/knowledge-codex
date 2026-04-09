@@ -1,0 +1,19 @@
+{
+  "name": "knowledge",
+  "version": "0.1.0",
+  "description": "Knowledge vault runtime — journal, search, enrichment, compaction recovery.",
+  "author": {
+    "name": "Tim Garthwaite",
+    "url": "https://github.com/mividtim"
+  },
+  "repository": "https://github.com/agiterra/knowledge-codex",
+  "license": "MIT",
+  "keywords": ["knowledge", "memory", "vault", "journal", "search", "enrichment"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Knowledge",
+    "shortDescription": "Knowledge vault runtime — journal, search, enrichment, compaction recovery",
+    "developerName": "Agiterra",
+    "category": "Developer Tools"
+  }
+}
