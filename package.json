@@ -1,6 +1,6 @@
 {
   "name": "@agiterra/knowledge-codex",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Knowledge vault runtime for Codex CLI — journal, search, enrichment, compaction recovery.",
   "license": "MIT",
   "type": "module",

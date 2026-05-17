@@ -1,6 +1,6 @@
 {
   "name": "knowledge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Knowledge vault runtime — journal, search, enrichment, compaction recovery.",
   "author": {
     "name": "Tim Garthwaite",
