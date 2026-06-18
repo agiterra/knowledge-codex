@@ -15,13 +15,15 @@ INPUT=$(cat)
 CWD=$(echo "$INPUT" | jq -r '.cwd // empty')
 
 # Determine vault directory
-VAULT_DIR="$CWD/${KNOWLEDGE_VAULT:-.knowledge}"
+# Vault via the shared knowledge-tools primitive (absolute KNOWLEDGE_VAULT wins; else $CWD/.knowledge).
+__RV="$(dirname "$0")/../node_modules/@agiterra/knowledge-tools/scripts/resolve-vault.sh"
+if [ -f "$__RV" ]; then . "$__RV"; else VAULT_DIR="${KNOWLEDGE_VAULT:-.knowledge}"; case "$VAULT_DIR" in /*) :;; *) VAULT_DIR="$CWD/$VAULT_DIR";; esac; fi
 if [ ! -d "$VAULT_DIR" ]; then
     exit 0
 fi
 
-# Check if vault is inside a git repo
-cd "$CWD"
+# Operate in the vault's own dir/repo (differs from CWD when KNOWLEDGE_VAULT is absolute)
+cd "$(dirname "$VAULT_DIR")"
 if ! git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
     exit 0
 fi
